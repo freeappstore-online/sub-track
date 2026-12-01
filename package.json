@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "license": "MIT",
   "type": "module",
+  "packageManager": "pnpm@12.25.1",
   "scripts": {
     "dev": "pnpm --filter ./web dev",
     "build": "pnpm --filter ./web build",
