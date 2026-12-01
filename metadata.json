@@ -1,0 +1,6 @@
+{
+  "name": "SubTrack",
+  "description": "Privacy-first subscription tracker for Australian and multi-currency recurring bills, savings insights, and renewal reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+{
+  "appId": "sub-track",
+  "name": "SubTrack",
+  "type": "connected",
+  "entry": "web",
+  "buildDir": "web/dist",
+  "buildCommand": "pnpm --filter ./web build",
+  "minViewportWidth": 320
+}

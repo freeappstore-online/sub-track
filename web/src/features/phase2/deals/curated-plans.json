@@ -1,0 +1,43 @@
+[
+  {
+    "serviceSlug": "netflix",
+    "serviceName": "Netflix",
+    "region": "AU",
+    "planName": "Standard with ads",
+    "monthlyPrice": 7.99,
+    "currency": "AUD"
+  },
+  {
+    "serviceSlug": "netflix",
+    "serviceName": "Netflix",
+    "region": "AU",
+    "planName": "Standard",
+    "monthlyPrice": 18.99,
+    "currency": "AUD"
+  },
+  {
+    "serviceSlug": "spotify",
+    "serviceName": "Spotify",
+    "region": "AU",
+    "planName": "Individual",
+    "monthlyPrice": 13.99,
+    "currency": "AUD"
+  },
+  {
+    "serviceSlug": "spotify",
+    "serviceName": "Spotify",
+    "region": "AU",
+    "planName": "Duo",
+    "monthlyPrice": 19.99,
+    "currency": "AUD"
+  },
+  {
+    "serviceSlug": "microsoft-365",
+    "serviceName": "Microsoft 365",
+    "region": "AU",
+    "planName": "Personal Annual",
+    "monthlyPrice": 13.25,
+    "yearlyPrice": 159.0,
+    "currency": "AUD"
+  }
+]
